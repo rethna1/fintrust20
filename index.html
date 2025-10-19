@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FinTrust MF Distribution — Start Your SIP</title>
+  <meta name="description" content="FinTrust MF Distribution — AMFI-registered mutual fund distributor. Start SIP for Dream Home, Retirement, Child Education or NRI investments." />
+  <meta name="theme-color" content="#000000">
+
+  <style>
+    /* Reset & base */
+    :root {
+      --bg: #ffffff;
+      --text: #111111;
+      --muted: #666666;
+      --card: #f7f7f7;
+      --accent: #000000; /* purely black & white theme */
+      --radius: 10px;
+      --max-width: 980px;
+      --container-padding: 18px;
+      --shadow: 0 6px 18px rgba(0,0,0,0.06);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    * {box-sizing: border-box}
+    html,body {height:100%}
+    body {
+      margin:0;
+      background: var(--bg);
+      color: var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      font-size:16px;
+    }
+
+    .wrap {
+      max-width: var(--max-width);
+      margin: 28px auto;
+      padding: var(--container-padding);
+    }
+
+    header {
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:12px;
+      margin-bottom: 22px;
+    }
+
+    .brand {
+      display:flex;
+      flex-direction:column;
+      text-align:center;
+    }
+    .brand h1 {
+      margin:0;
+      font-size:20px;
+      font-weight:700;
+      color:var(--text);
+    }
+    .brand p {
+      margin: 4px 0 0 0;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    /* Hero */
+    .hero {
+      display:flex;
+      gap:26px;
+      align-items:center;
+      background: linear-gradient(180deg, #fff 0%, #fbfbfb 100%);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+      flex-wrap:wrap;
+    }
+    .hero-left {
+      flex:1 1 320px;
+    }
+    .hero h2 {
+      margin:0 0 8px 0;
+      font-size:24px;
+      font-weight:800;
+      color:var(--text);
+      text-align: center; /* center hero subheading */
+    }
+    .hero p { margin:0 0 14px 0; color:var(--muted); }
+
+    .cta-row {
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+    .btn {
+      border:2px solid var(--accent);
+      background:var(--accent);
+      color:#fff;
+      padding:10px 16px;
+      border-radius:8px;
+      font-weight:700;
+      text-decoration:none;
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      cursor:pointer;
+      transition: transform .08s ease, opacity .08s ease;
+    }
+    .btn:hover { transform:translateY(-3px); opacity:.95 }
+    .btn.ghost {
+      background:transparent;
+      color:var(--accent);
+    }
+
+    .hero-right {
+      width:320px;
+      min-width:260px;
+      border-radius:10px;
+      background: #fff;
+      padding:12px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.03);
+      border:1px solid #eee;
+    }
+    .contact-line { font-size:14px; color:var(--muted); display:flex; gap:6px; align-items:center; }
+    .phone { font-weight:700; color:var(--text); font-size:15px; }
+
+    /* Trust section */
+    .trust {
+      display:flex;
+      gap:14px;
+      margin-top:18px;
+      flex-wrap:wrap;
+    }
+    .trust .card {
+      background:var(--card);
+      padding:14px;
+      border-radius:10px;
+      flex:1 1 220px;
+      min-width:160px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.02);
+    }
+    .card h4 { margin:0 0 6px 0; font-size:15px }
+    .card p { margin:0; color:var(--muted); font-size:13px }
+
+    /* Goals */
+    .goals {
+      margin-top:26px;
+      display:grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap:14px;
+    }
+    .goal-card {
+      background:#fff;
+      border-radius:12px;
+      padding:16px;
+      border:1px solid #eaeaea;
+      box-shadow: var(--shadow);
+    }
+    .goal-card h3 { margin:0 0 8px 0; font-size:16px }
+    .goal-card p { margin:0 0 12px 0; color:var(--muted); font-size:14px }
+
+    /* Calculators */
+    .calc-wrap {
+      margin-top:24px;
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:16px;
+    }
+    .calc-card {
+      background:#fff;
+      border-radius:12px;
+      padding:16px;
+      border:1px solid #eee;
+      box-shadow: 0 8px 22px rgba(0,0,0,0.03);
+    }
+    .tabs { display:flex; gap:8px; margin-bottom:12px; flex-wrap:wrap; }
+    .tab {
+      padding:8px 12px;
+      border-radius:8px;
+      border:1px solid #ddd;
+      background:transparent;
+      cursor:pointer;
+      font-weight:600;
+      color:var(--muted);
+    }
+    .tab.active { background:var(--accent); color:#fff; border-color:var(--accent) }
+
+    .form-row { display:flex; gap:12px; margin-bottom:10px; flex-wrap:wrap; align-items:center; }
+    .form-row label { min-width:120px; color:var(--muted); font-size:14px; }
+    .form-row input[type="number"],
+    .form-row input[type="text"],
+    .form-row select {
+      flex:1;
+      padding:8px 10px;
+      border-radius:8px;
+      border:1px solid #ddd;
+      background:#fff;
+    }
+    .result {
+      margin-top:10px;
+      padding:12px;
+      border-radius:10px;
+      background:var(--card);
+      color:var(--text);
+      font-weight:700;
+    }
+    .small { font-size:13px; color:var(--muted); font-weight:600; }
+
+    /* Calculator disclaimer inside calc-card */
+    .calc-card .calc-disclaimer {
+      font-size: 13px;
+      color: var(--muted);
+      text-align: justify; /* fully justified */
+      margin-top: 12px;
+      line-height: 1.4;
+    }
+
+    /* WhatsApp floating */
+    .whatsapp {
+      position:fixed;
+      right:18px;
+      bottom:18px;
+      z-index:9999;
+    }
+    .whatsapp a {
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      background:#25D366;
+      color:#fff;
+      padding:12px 14px;
+      border-radius:40px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.18);
+      text-decoration:none;
+      font-weight:700;
+      font-size:14px;
+    }
+    .whatsapp a .w-icon {
+      width:24px; height:24px; display:inline-block; background:#fff; color:#25D366; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:800;
+    }
+
+    /* Footer */
+    footer {
+      margin-top:28px;
+      border-top:1px solid #eee;
+      padding-top:16px;
+      display:flex;
+      flex-direction:column;
+      gap:10px;
+      color:var(--muted);
+      font-size:13px;
+    }
+    footer .arn { font-weight:700; color:var(--text); font-size:14px }
+    footer .disclaimer { color:var(--muted); line-height:1.5; text-align: justify; } /* justified now */
+
+    /* Responsive tweaks */
+    @media (max-width:720px) {
+      .hero { padding:14px }
+      .hero-right { width:100% }
+      .brand h1 { font-size:18px }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="wrap">
+
+    <!-- Header --><header style="text-align:center; padding:25px 20px 10px;">
+
+  <!-- 🔹 FinTrust Logo -->
+  <div style="margin-bottom:-8px;">
+    <a href="https://wa.me/918590858767" target="_blank">
+      <img 
+        src="https://i.postimg.cc/LXgkJ3dG/6-E7-C1-CA4-E19-E-48-D9-9-C28-027-B05-ACA76-B.png" 
+        alt="FinTrust Logo" 
+        style="cursor:pointer; height:auto; max-width:130px; vertical-align:middle;">
+    </a>
+  </div>
+
+  <!-- 🔹 Headings -->
+  <h1 style="font-size:28px; font-weight:600; margin:5px 0 0; color:#111;">
+    FinTrust MF Distribution
+  </h1>
+
+  <p style="font-size:14px; color:#555; margin:4px 0;">
+“Helping you invest smarter for your dreams — Home, Retirement & Education.”
+  </p>
+<!-- Start SIP Online Button - WhatsApp Green Theme -->
+<div style="text-align:center; margin-top:25px;">
+  <a href="https://sbimf.app/BFE370uTvQxy"
+     target="_blank"
+     style="
+        background-color:#25D366;
+        color:#fff;
+        padding:14px 34px;
+        text-decoration:none;
+        font-size:18px;
+        font-weight:600;
+        border-radius:8px;
+        box-shadow:0 4px 6px rgba(0,0,0,0.2);
+        display:inline-block;
+        transition:background-color 0.3s ease;
+     "
+     onmouseover="this.style.backgroundColor='#1DA851'"
+     onmouseout="this.style.backgroundColor='#25D366'">
+     🌟 Invest in SIP Online (via Authorized Platforms)
+  </a>
+</div>
+  </p>
+  
+</header>
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-left">
+        <h2 id="hero-title">Plan your Wealth — Dream Home, Retirement, Education</h2>
+        <p>Customized goal-based investment plans and personal guidance. Start a SIP from ₹500. Call or WhatsApp us to begin.</p>
+
+        <div class="cta-row">
+          <a class="btn" href="#calculators" id="start-sip">Start SIP Now</a>
+          <a class="btn ghost" href="#goal-planner" id="get-plan">Get Free Goal Plan</a>
+          <a class="btn" href="https://wa.me/918590858767" target="_blank" rel="noopener" id="chat-wa">Chat on WhatsApp</a>
+        </div>
+
+        <div class="trust" style="margin-top:16px;">
+          <div class="card">
+            <h4>Trusted & Compliant</h4>
+            <p>AMFI registered — ARN displayed in footer</p>
+          </div>
+          <div class="card">
+            <h4>Personal Guidance</h4>
+            <p>Goal-based plans for NRIs, retirees & families</p>
+          </div>
+          <div class="card">
+            <h4>Transparent</h4>
+            <p>Regular reports & WhatsApp service</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-right" aria-label="Contact widget">
+        <div class="contact-line"><span class="small">Call / WhatsApp</span></div>
+        <div style="margin-top:6px" class="phone">📞 8590858767</div>
+        <p class="small" style="margin-top:10px">Send a message on WhatsApp for a quick goal review and a personalized plan.</p>
+
+        <div style="margin-top:12px">
+          <a class="btn" href="https://wa.me/918590858767" target="_blank" rel="noopener">Message on WhatsApp</a>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Goals -->
+    <section aria-labelledby="goals-title">
+      <h2 id="goals-title" style="font-size:18px; margin:6px 0 10px 0;">Goals we help with</h2>
+      <div class="goals">
+        <div class="goal-card">
+          <h3>🏠 Dream Home</h3>
+          <p>Plan your downpayment and monthly saving with a straightforward SIP plan.</p>
+          <a class="btn ghost" href="#calculators">Plan Now</a>
+        </div>
+        <div class="goal-card">
+          <h3>👴 Retirement</h3>
+          <p>Build a tax-efficient corpus for a comfortable retirement with steady SIPs.</p>
+          <a class="btn ghost" href="#calculators">Plan Now</a>
+        </div>
+        <div class="goal-card">
+          <h3>🎓 Child Education</h3>
+          <p>Start early — let compounding do the heavy lifting for future tuition & expenses.</p>
+          <a class="btn ghost" href="#calculators">Plan Now</a>
+        </div>
+        <div class="goal-card">
+          <h3>🌏 NRI Investments</h3>
+          <p>Solutions for NRIs — repatriation guidance, documentation assistance & personalized portfolios.</p>
+          <a class="btn ghost" href="#calculators">Plan Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calculators -->
+    <section id="calculators" aria-labelledby="calc-title" class="calc-wrap">
+      <div class="calc-card">
+        <h2 id="calc-title" style="margin:0 0 12px 0; font-size:18px">Calculators</h2>
+
+        <div class="tabs" role="tablist" aria-label="Calculator tabs">
+          <button class="tab active" data-tab="sip">SIP Calculator</button>
+          <button class="tab" data-tab="lumpsum">Lumpsum Future Value</button>
+          <button class="tab" data-tab="goal">Goal Planner (required SIP)</button>
+        </div>
+
+        <!-- SIP Calculator -->
+        <div class="calc-body" id="sip" style="display:block">
+          <div class="form-row">
+            <label>Monthly SIP (₹)</label>
+            <input id="sip-amount" type="number" value="500" min="100" />
+          </div>
+          <div class="form-row">
+            <label>Expected annual return (%)</label>
+            <input id="sip-rate" type="number" value="12" step="0.1" />
+          </div>
+          <div class="form-row">
+            <label>Duration (years)</label>
+            <input id="sip-years" type="number" value="10" min="1" />
+          </div>
+          <div style="display:flex; gap:10px; margin-top:8px;">
+            <button class="btn" id="sip-calc">Calculate</button>
+            <button class="btn ghost" id="sip-reset">Reset</button>
+          </div>
+
+          <div class="result" id="sip-result" aria-live="polite" style="display:none"></div>
+          <div class="small" style="margin-top:10px">Result uses monthly compounding approximation (standard SIP formula).</div>
+        </div>
+
+        <!-- Lumpsum -->
+        <div class="calc-body" id="lumpsum" style="display:none">
+          <div class="form-row">
+            <label>Present Lumpsum (₹)</label>
+            <input id="lump-amount" type="number" value="100000" min="1" />
+          </div>
+          <div class="form-row">
+            <label>Annual return (%)</label>
+            <input id="lump-rate" type="number" value="10" step="0.1" />
+          </div>
+          <div class="form-row">
+            <label>Duration (years)</label>
+            <input id="lump-years" type="number" value="5" min="1" />
+          </div>
+          <div style="display:flex; gap:10px; margin-top:8px;">
+            <button class="btn" id="lump-calc">Calculate</button>
+            <button class="btn ghost" id="lump-reset">Reset</button>
+          </div>
+
+          <div class="result" id="lump-result" aria-live="polite" style="display:none"></div>
+          <div class="small" style="margin-top:10px">Uses annual compounding.</div>
+        </div>
+
+        <!-- Goal planner -->
+        <div class="calc-body" id="goal" style="display:none">
+          <div class="form-row">
+            <label>Goal Amount (₹)</label>
+            <input id="goal-amt" type="number" value="1000000" min="1" />
+          </div>
+          <div class="form-row">
+            <label>Expected annual return (%)</label>
+            <input id="goal-rate" type="number" value="12" step="0.1" />
+          </div>
+          <div class="form-row">
+            <label>Time horizon (years)</label>
+            <input id="goal-years" type="number" value="10" min="1" />
+          </div>
+          <div class="form-row">
+            <label>Initial lumpsum (optional, ₹)</label>
+            <input id="goal-lumpsum" type="number" value="0" min="0" />
+          </div>
+
+          <div style="display:flex; gap:10px; margin-top:8px;">
+            <button class="btn" id="goal-calc">Calculate Required SIP</button>
+            <button class="btn ghost" id="goal-reset">Reset</button>
+          </div>
+
+          <div class="result" id="goal-result" aria-live="polite" style="display:none"></div>
+          <div class="small" style="margin-top:10px">This estimates the monthly SIP required to reach your goal using monthly compounding.</div>
+        </div>
+
+        <!-- Calculator Disclaimer -->
+        <div class="calc-disclaimer">
+          Disclaimer: The calculations provided here are estimates for informational purposes only. Actual returns may vary due to
+          market conditions, fund performance, taxes, and other factors. Please read all scheme-related documents carefully before investing.
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Quick connect -->
+    <section style="margin-top:18px; display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
+      <div style="flex:1; min-width:220px;">
+        <h3 style="margin:0 0 6px 0">Need help choosing funds?</h3>
+        <p style="margin:0; color:var(--muted)">Message us on WhatsApp for a free portfolio review and a suggested lump sum / SIP split.</p>
+      </div>
+      <div>
+        <a class="btn" href="https://wa.me/918590858767" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="arn">Rethnakaran V P | ARN-13371 | AMFI-Registered Mutual Fund Distributor</div>
+      <div>All transactions are processed directly on official fund platforms. We never handle your funds. </div>
+      <div>FinTrust MF Distribution | 📞 8590858767</div>
+      <div class="disclaimer">Mutual fund investments are subject to market risks. Please read all scheme-related documents carefully before investing.</div>
+      <p>© 2025 FinTrust MF Distribution | All Rights Reserved</p>
+    </footer>
+
+  </div> <!-- wrap -->
+
+  <!-- WhatsApp floating -->
+  <div class="whatsapp" aria-hidden="false">
+    <a href="https://wa.me/918590858767" target="_blank" rel="noopener">
+      <span class="w-icon">💬</span>
+      Chat FinTrust
+    </a>
+  </div>
+
+  <script>
+    // Tab switching
+    document.querySelectorAll('.tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+        btn.classList.add('active');
+        const tab = btn.getAttribute('data-tab');
+        document.querySelectorAll('.calc-body').forEach(cb => cb.style.display = 'none');
+        const el = document.getElementById(tab);
+        if (el) el.style.display = 'block';
+        window.location.hash = '#calculators';
+      });
+    });
+
+    // Utility: format INR with rupee symbol and grouping
+    function fmtINR(x) {
+      const n = Math.round(x);
+      return '₹' + n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    }
+
+    /* SIP Calculator */
+    document.getElementById('sip-calc').addEventListener('click', () => {
+      const P = parseFloat(document.getElementById('sip-amount').value) || 0;
+      const annual = parseFloat(document.getElementById('sip-rate').value) || 0;
+      const years = parseFloat(document.getElementById('sip-years').value) || 0;
+      const r = annual / 100 / 12;
+      const n = Math.round(years * 12);
+      if (P <= 0 || n <= 0) {
+        showResult('sip-result','Please enter valid SIP amount and duration.');
+        return;
+      }
+      const fv = P * ( (Math.pow(1 + r, n) - 1) / r ) * (1 + r);
+      const totalInvested = P * n;
+      const gain = fv - totalInvested;
+      const c = document.getElementById('sip-result');
+      c.style.display = 'block';
+      c.innerHTML = `${fmtINR(fv)} <div style="font-weight:600; font-size:13px; color:var(--muted); margin-top:6px">
+        Total invested: ${fmtINR(totalInvested)} • Estimated gain: ${fmtINR(gain.toFixed(0))}
+      </div>`;
+    });
+
+    document.getElementById('sip-reset').addEventListener('click', () => {
+      document.getElementById('sip-amount').value = 500;
+      document.getElementById('sip-rate').value = 12;
+      document.getElementById('sip-years').value = 10;
+      hideResult('sip-result');
+    });
+
+    /* Lumpsum Calculator */
+    document.getElementById('lump-calc').addEventListener('click', () => {
+      const PV = parseFloat(document.getElementById('lump-amount').value) || 0;
+      const annual = parseFloat(document.getElementById('lump-rate').value) || 0;
+      const years = parseFloat(document.getElementById('lump-years').value) || 0;
+      const r = annual / 100;
+      if (PV <= 0 || years <= 0) {
+        showResult('lump-result','Please enter valid amount and duration.');
+        return;
+      }
+      const fv = PV * Math.pow(1 + r, years);
+      const gain = fv - PV;
+      const c = document.getElementById('lump-result');
+      c.style.display = 'block';
+      c.innerHTML = `${fmtINR(fv)} <div style="font-weight:600; font-size:13px; color:var(--muted); margin-top:6px">
+        Present amount: ${fmtINR(PV)} • Estimated gain: ${fmtINR(gain.toFixed(0))}
+      </div>`;
+    });
+
+    document.getElementById('lump-reset').addEventListener('click', () => {
+      document.getElementById('lump-amount').value = 100000;
+      document.getElementById('lump-rate').value = 10;
+      document.getElementById('lump-years').value = 5;
+      hideResult('lump-result');
+    });
+
+    /* Goal Planner */
+    document.getElementById('goal-calc').addEventListener('click', () => {
+      const goal = parseFloat(document.getElementById('goal-amt').value) || 0;
+      const annual = parseFloat(document.getElementById('goal-rate').value) || 0;
+      const years = parseFloat(document.getElementById('goal-years').value) || 0;
+      const L = parseFloat(document.getElementById('goal-lumpsum').value) || 0;
+      const r = annual / 100 / 12;
+      const n = Math.round(years * 12);
+      if (goal <= 0 || years <= 0) {
+        showResult('goal-result','Please enter valid goal amount and time horizon.');
+        return;
+      }
+
+      const lumpsumFuture = L * Math.pow(1 + r, n);
+      const denom = r === 0 ? n : ( (Math.pow(1 + r, n) - 1) / r ) * (1 + r);
+      const P = (goal - lumpsumFuture) / denom;
+      if (P <= 0) {
+        showResult('goal-result', `No additional SIP required — your lumpsum and expected returns may already cover this goal.`);
+        return;
+      }
+      const c = document.getElementById('goal-result');
+      c.style.display = 'block';
+      c.innerHTML = `Required monthly SIP: ${fmtINR(Math.ceil(P))} <div style="font-weight:600; font-size:13px; color:var(--muted); margin-top:6px">
+        To reach ${fmtINR(goal)} in ${years} years at ${annual}% p.a. (monthly compounding).
+      </div>`;
+    });
+
+    document.getElementById('goal-reset').addEventListener('click', () => {
+      document.getElementById('goal-amt').value = 1000000;
+      document.getElementById('goal-rate').value = 12;
+      document.getElementById('goal-years').value = 10;
+      document.getElementById('goal-lumpsum').value = 0;
+      hideResult('goal-result');
+    });
+
+    function showResult(id, text) {
+      const el = document.getElementById(id);
+      el.style.display = 'block';
+      el.innerHTML = `<div style="color:var(--muted); font-weight:600">${text}</div>`;
+    }
+    function hideResult(id) {
+      const el = document.getElementById(id);
+      el.style.display = 'none';
+      el.innerHTML = '';
+    }
+
+    // Accessibility: anchor to calculators when clicking CTA
+    document.getElementById('start-sip').addEventListener('click', (e) => {
+      e.preventDefault();
+      location.hash = '#calculators';
+      document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+      document.querySelector('.tab[data-tab="sip"]').classList.add('active');
+      document.querySelectorAll('.calc-body').forEach(cb => cb.style.display = 'none');
+      document.getElementById('sip').style.display = 'block';
+      window.scrollTo({ top: document.getElementById('calculators').offsetTop - 20, behavior: 'smooth' });
+    });
+
+    document.getElementById('get-plan').addEventListener('click', (e) => {
+      e.preventDefault();
+      location.hash = '#goal-planner';
+      const goals = document.getElementById('goals-title');
+      if (goals) goals.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    // Quick analytics log
+    document.querySelectorAll('.btn').forEach(b => {
+      b.addEventListener('click', () => console.log('CTA click:', b.textContent.trim(), new Date().toISOString()));
+    });
+  </script>
+
+</body>
+</html>
